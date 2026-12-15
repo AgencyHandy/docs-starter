@@ -201,6 +201,17 @@ The Invoice Reminder feature lets you automatically notify clients about upcomin
   </Step>
 </Steps>
 
+### Which reminders an invoice gets
+
+- **Workspace default.** The reminders you set in **Invoices → Settings → Default Invoice Reminder** apply to every new invoice that doesn't have its own reminder settings. There is no per-client default.
+- **One invoice.** To change the reminders of a single invoice, open it, click **Edit**, and change the reminder settings at the bottom of its **Template** section. Paid invoices are locked, so their reminders can't be changed (they never send anyway).
+- **Subscription (recurring) invoices.** Each new renewal invoice copies the reminder settings of the previous invoice in that subscription (or, if that one had none, the subscription's own reminders). To change the reminders for all future renewals, change them on the newest **Open** invoice of that subscription. If the newest one is already Paid, wait for the next renewal invoice and change it there; the renewals after it follow.
+- **Paid stops reminders.** Reminders only send for Open invoices with a due date, so marking an invoice Paid stops its remaining reminders, including any "past due" notice.
+
+<Note>
+  Ticking **update reminder settings for currently active invoices too** reschedules the reminders of invoices that are Open and have a due date right now. It does not change Paid invoices.
+</Note>
+
 ## Direct Invoices (Without an Order ID)
 
 When you need to bill a client quickly without creating an order first, use the Direct Invoice workflow.

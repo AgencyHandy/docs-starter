@@ -61,26 +61,44 @@ Click **Filter → + Add Filter** to open the filter panel. You can combine mult
 
 | Filter | What It Does |
 |--------|--------------|
+| **Client** | Show tasks for orders of a particular client |
 | **Order ID** | Show tasks linked to a specific order number |
-| **Assignee** | Show tasks assigned to a particular team member |
+| **Assignee** | Show tasks assigned to a particular team member (pick yourself to see only your tasks) |
 | **Status** | Filter by task progress: Pending, In Progress, Review, Done, etc. |
-| **Priority** | Focus on High, Medium, or Low priority tasks |
+| **Priority** | Focus on Highest, High or Normal priority tasks |
 | **Label** | Narrow down by task labels or categories |
-| **Kick Off Date** | Show tasks starting on or after a specific date |
-| **End Date** | Show tasks due by a specific date |
 
 <Note>
-  Filters are available only on the All Tasks page. They persist during your browser session but reset on page refresh. Filters affect only your view and do not change what other users see.
+  There is **no date filter** on the All Tasks page: you cannot filter by kick-off date, end date or due date, and there is no "Overdue", "Today" or "Next 7 days" filter. Filters persist during your browser session but reset on page refresh, and they affect only your view.
 </Note>
 
 To clear all filters, click **Clear Filters** to return to the full, unfiltered list.
 
 ### Sorting
 
-Sort the task list by:
-- **Due date** — surface tasks that are coming up or already overdue
-- **Priority** — bring the most critical tasks to the top
-- **Creation time** — see recently added tasks first
+Click **Sort** to choose one order for the list. The options are:
+
+| Sort | Options |
+|------|---------|
+| **Sort A to Z** | Order ID, Task ID, Task name, Status, Priority |
+| **Sort Z to A** | Order ID, Task name, Priority, Status, Task ID |
+| **Sort By Created Date** | Oldest or Newest |
+
+<Warning>
+  You **cannot sort tasks by due date (End date)** on the All Tasks page, in either the list or the board view. The table's column headers are not clickable, and there is no column settings (gear) menu or saved views. The **End date** column shows each task's due date, but only as information.
+</Warning>
+
+### Seeing your tasks in due-date order
+
+Because there is no due-date sort, use one of these instead:
+
+1. **Filter, then scan the End date column.** Add the **Assignee** filter with your own name (and **Priority** if you only want Highest or High work), then read down the **End date** column.
+2. **Export and sort in a spreadsheet.** Open the page's action menu and choose **Export** (xlsx or csv). The file includes the task name, assignee, status, priority and **End date**, so you can sort by End date in Excel or Google Sheets. Export is not available to the Employee/Assignee role.
+3. **Ask Handy.** In the Ask Handy chat, ask "list my open tasks by due date" and it lists them in date order.
+
+### Board view
+
+The board view groups tasks into one column per status. It has no sorting by date either.
 
 ### Breadcrumb Navigation
 
