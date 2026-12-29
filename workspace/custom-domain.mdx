@@ -124,3 +124,48 @@ After saving, return to **Workspace Config → Custom Domain** in AgencyHandy to
 - **Exact records required:** Enter the CNAME Type, Name, and Value exactly as shown in AgencyHandy. Any typo or missing character prevents the connection.
 - **Cloudflare proxy must be off:** Always set Cloudflare records to **DNS Only** for AgencyHandy custom domain verification.
 - **Admin-only access:** Only Super Admins and Admins can add, modify, or delete custom domain settings.
+
+---
+
+## Client app: install your portal on phones
+
+Once your custom domain is connected, you can turn your portal into an installable app with your own name and icon. It is a web app (PWA), not a native App Store or Google Play app, so clients and team members install it straight from your domain. There is nothing to download from an app store.
+
+The client app is a one-time **$50** add-on. Set it up in **Workspace Config → Client app**.
+
+### What you can set
+
+- **Look:** app name, home screen name, icon and colors. They start from your workspace branding.
+- **Layout:** **Bottom tabs**, **Side menu** or **Home dashboard**, and the screen the app opens on (Chat, Inbox, Orders or Home).
+- **Who can install:** clients, team members, or both, and whether a small install banner is shown.
+- **Push notifications:** turn each type on or off. Each person can still mute them in their own notification preferences.
+
+### Push notifications
+
+The installed app sends real push notifications with your app name and icon for:
+
+- **New chat messages** (respecting each conversation's mute and Do not disturb)
+- **Inbox:** mentions, replies, approvals and anything in the notification center
+- **Order updates:** status changes, new tasks, delivered files and comments
+
+Each person allows notifications once after installing. On iPhone, push works only after the app is added to the Home Screen (iOS 16.4 or later).
+
+### How people install it
+
+<Steps>
+  <Step title="iPhone and iPad">
+    Open your portal in **Safari**, tap **Share**, then tap **Add to Home Screen**.
+  </Step>
+  <Step title="Android">
+    Open your portal in **Chrome** and tap **Install app** when it is offered, or open the menu and tap **Install app**.
+  </Step>
+  <Step title="Computer">
+    In Chrome or Edge, click the install icon in the address bar.
+  </Step>
+</Steps>
+
+**Workspace Config → Client app → Installed devices** shows who installed the app and on which device and browser.
+
+<Note>
+  The app installs only from your custom domain. There is no AgencyHandy-branded app, and the default AgencyHandy address cannot be installed.
+</Note>
